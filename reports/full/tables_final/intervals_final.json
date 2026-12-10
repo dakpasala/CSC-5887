@@ -1,0 +1,16 @@
+{
+  "system": "routed__A__final3_specialists",
+  "scale_Q": 1.0273605667329335,
+  "calibration_rows": 390871,
+  "quantile_runs": {
+    "first": [
+      "quantile__A__X_all-anyhist-dlatt__lightgbm__final_q10",
+      "quantile__A__X_all-anyhist-dlatt__lightgbm__final_q90"
+    ],
+    "returning": [
+      "quantile__A__X_all-history_rich-anyhist-dlatt__lightgbm__histrows__final_q10",
+      "quantile__A__X_all-history_rich-anyhist-dlatt__lightgbm__histrows__final_q90"
+    ]
+  },
+  "spread_floor_kg": 1.0
+}

@@ -1,0 +1,18 @@
+{
+  "D_plus_equipment": {
+    "conformal_correction_kg": 0.29621350429559357,
+    "calibration_rows": 390871,
+    "feature_set": "D_plus_equipment",
+    "history_only": false,
+    "lo_run": "quantile__A__D_plus_equipment__lightgbm__q10",
+    "hi_run": "quantile__A__D_plus_equipment__lightgbm__q90"
+  },
+  "D_plus_equipment+history_rich": {
+    "conformal_correction_kg": 0.5611543072871541,
+    "calibration_rows": 272140,
+    "feature_set": "D_plus_equipment+history_rich",
+    "history_only": true,
+    "lo_run": "quantile__A__D_plus_equipment-history_rich__lightgbm__histrows__q10",
+    "hi_run": "quantile__A__D_plus_equipment-history_rich__lightgbm__histrows__q90"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "final": true,
+  "scored_partition": "test",
+  "n_runs": 284,
+  "bootstrap_reps": 200,
+  "bootstrap_unit": "lifter",
+  "split_id": "9eacfcc77688"
+}
