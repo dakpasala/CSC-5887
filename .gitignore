@@ -10,3 +10,8 @@ data/raw/
 data/processed/
 artifacts/
 .DS_Store
+
+# Paper drafts and agent instructions (kept local)
+paper/
+AGENTS.md
+CLAUDE.md
