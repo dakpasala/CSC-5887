@@ -11,7 +11,7 @@ data/processed/
 artifacts/
 .DS_Store
 
-# Paper drafts and agent instructions (kept local)
+# neurips compiled paper
 paper/
 AGENTS.md
 CLAUDE.md
